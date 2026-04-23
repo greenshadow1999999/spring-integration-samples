@@ -26,7 +26,7 @@ import org.springframework.integration.samples.loanbroker.LoanBrokerGateway;
 import org.springframework.integration.samples.loanbroker.domain.Customer;
 import org.springframework.integration.samples.loanbroker.domain.LoanQuote;
 import org.springframework.integration.samples.loanbroker.domain.LoanRequest;
-//commit test
+//commit test 2
 /**
  * @author Oleg Zhurakousky
  * @author Gary Russell
