@@ -1,6 +1,0 @@
-description = 'Dynamic FTP Demo'
-
-dependencies {
-	api 'org.springframework.integration:spring-integration-ftp'
-	api "org.apache.logging.log4j:log4j-core:$log4jVersion"
-}
