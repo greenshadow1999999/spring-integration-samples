@@ -12,7 +12,7 @@
 
 	<gateway id="loanBrokerGateway"
 			default-request-channel="loanRequestsChannel"
-			service-interface="org.springframework.integration.samples.loanbroker.LoanBrokerGateway">
+			service-interface="org.springframework.integration.samples.loanbroker.gateway.LoanBrokerGateway">
 		<method name="getBestLoanQuote">
 			<header name="RESPONSE_TYPE" value="BEST"/>
 		</method>
@@ -34,7 +34,7 @@
 	<!-- Messages are sent to the banks via bank channels and will be received and processed by an aggregator -->
 	
 	<aggregator input-channel="loanQuotesChannel" method="aggregateQuotes">
-		<beans:bean class="org.springframework.integration.samples.loanbroker.LoanQuoteAggregator"/>
+		<beans:bean class="org.springframework.integration.samples.loanbroker.aggregator.LoanQuoteAggregator"/>
 	</aggregator>
 	
 </beans:beans>

@@ -14,11 +14,12 @@
  * limitations under the License.
  */
 
-package org.springframework.integration.samples.loanbroker;
+package org.springframework.integration.samples.loanbroker.aggregator;
 
 import java.util.Collections;
 import java.util.List;
 
+import org.springframework.integration.samples.loanbroker.gateway.LoanBrokerGateway;
 import org.springframework.integration.samples.loanbroker.domain.LoanQuote;
 import org.springframework.messaging.handler.annotation.Header;
 

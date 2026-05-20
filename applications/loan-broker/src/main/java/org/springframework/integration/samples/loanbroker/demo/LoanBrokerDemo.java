@@ -22,7 +22,7 @@ import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
 
 import org.springframework.context.support.ClassPathXmlApplicationContext;
-import org.springframework.integration.samples.loanbroker.LoanBrokerGateway;
+import org.springframework.integration.samples.loanbroker.gateway.LoanBrokerGateway;
 import org.springframework.integration.samples.loanbroker.domain.Customer;
 import org.springframework.integration.samples.loanbroker.domain.LoanQuote;
 import org.springframework.integration.samples.loanbroker.domain.LoanRequest;
